@@ -13,8 +13,9 @@ Proyecto final de **Procesos Estocásticos** enfocado en dimensionar el número 
 
 ```text
 .
-├── simulación.py                  # Código principal: difusión OU, validación y Monte Carlo
-├── figura1_trayectorias.png       # Trayectorias simuladas de tráfico frente a m(t) y umbrales
-├── figura2_convergencia_mc.png    # Convergencia de Monte Carlo en escala log-log
-├── reporte.tex                    # Código fuente LaTeX del reporte (máx. 2 páginas)
-└── README.md                      # Documentación del proyecto
+├── Proyecto_final
+    ├── simulación.py                  # Código principal: difusión OU, validación y Monte Carlo
+    ├── figura1_trayectorias.png       # Trayectorias simuladas de tráfico frente a m(t) y umbrales
+    ├── figura2_convergencia_mc.png    # Convergencia de Monte Carlo en escala log-log
+    └── reporte.tex                    # Código fuente LaTeX del reporte (máx. 2 páginas)
+└── README.md                          # Documentación del proyecto
